@@ -94,7 +94,7 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: Concepts and diagram
 
-API searches the databases for the ratings and the streaming services for the movie the user inputted. If request correct and the movie is found it will return links to the movie in both databases as well as needed data. 
+API searches the databases for the ratings and the streaming services for the movie the user inputted. If request correct and the movie is found it will return links to the movie in both databases as well as needed data like the comments. A movie has its rating, streaming link, 3 comments, picture, and small extra info. This data is formatted to JSON or similar then only the necessary data is shown in the frontend. 
 
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/55876843/215565360-2e3bcddf-01bc-4bdd-b2d7-9f47aa979ae7.png)
 
