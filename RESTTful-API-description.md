@@ -63,7 +63,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: Description
 
-We are creating a Web API that helps users browse and find movies. The API can find where a movie is streaming as well as gather quickly a rating and comments for the movie from a movie rating site like rotten tomatoes. This is useful for a user that finds a movie and wants to quickly know whether the movie is worth it and if so where to watch it. The API slots into place into a procedure that is annoyingly long for a person searching for the right film to watch. This API for example could serve as a part of a website that presents movies, to have a small box in the corner of the screen saying "movie of the day" and then the name and picture of the film as well as rating and link to watch it. The API could also be used in videos, since there exists nowadays channels online that have a minute's description or scene for a movie. The video itself or the description could use the API for extra info and convenience for the user.
+We are creating a Web API that helps users browse and find movies. The API can find where a movie is streaming as well as gather quickly a rating and comments for the movie from a movie rating site. This is useful for a user that finds a movie and wants to quickly know whether the movie is worth it and if so where to watch it. The API slots into place into a procedure that is annoyingly long for a person searching for the right film to watch. This API for example could serve as a part of a website that presents movies, to have a small box in the corner of the screen saying "movie of the day" and then the name and picture of the film as well as rating and link to watch it. The API could also be used in videos, since there exists nowadays channels online that have a minute's description or scene for a movie. The video itself or the description could use the API for extra info and convenience for the user.
 
 ---
 
@@ -132,7 +132,11 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: Similar APIs
+
+Utelly is an API that helps developers find movies or series in a streaming service. It outputs JSON data from the user's input. The JSON outputted includes the url for the movie in the streaming service as well as imdb, icons, date added and so forth. Utelly itself is a search & discovery SaaS Platform. 
+
+uNoGS is a API that user can input a movie into and it tells the user where the film they inputted can be watched on Netflix. This is a very good API that helps a lot of users using VPNs to go around geoblocked content. This is a functionality that could possibly be added to our API as well. 
 
 ---
 
