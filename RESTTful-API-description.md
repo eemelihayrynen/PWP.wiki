@@ -62,7 +62,7 @@ A really short version of an overview for the RESTful Web API could be:
 ---
 
 :pencil2: *Write your description here*
-
+We are creating a Web API that helps the user browse and find movies. The user inputs a name of a movie and then the API finds rotten tomatoes ratings to it and first few comments from there. It also finds if the movie is available for streaming in any of the most common streaming services. 
 ---
 
 
