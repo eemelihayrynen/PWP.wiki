@@ -149,7 +149,7 @@ uNoGS is a API that user can input a movie into and it tells the user where the 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Writing and researching |Eemeli Häyrynen|6h| 
 |||| 
 |||| 
 |||| 
