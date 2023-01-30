@@ -92,7 +92,9 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: 
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/55876843/215565360-2e3bcddf-01bc-4bdd-b2d7-9f47aa979ae7.png)
+
 
 ---
 
