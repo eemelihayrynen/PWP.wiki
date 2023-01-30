@@ -117,7 +117,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 :pencil2: Clients and services
 
-An API like this provides valuable data for multiple websites. A big example would be google that already does a similar interface when one searches for a movie. The API would simplify the data collection part on anyone's usecase. Also the beforementioned video creators could use this as a toolkit. Personally I would use this on my phone and search for a movie every time someone recommended me something or I saw a trailer on TV. 
+An API like this provides valuable data for multiple websites. A big example would be google that already does a similar interface when one searches for a movie. The API would simplify the data collection part on anyone's usecase. A website could also use this API when writing an review, just include a screenshot of the ratings and comments the API provides for assurance. Also the beforementioned video creators could use this as a toolkit. Personally I would use this on my phone and search for a movie every time someone recommended me something or I saw a trailer on TV. The uses are clearly existing.
 
 ## Related work
 <details>
