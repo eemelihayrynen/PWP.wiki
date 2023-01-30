@@ -115,9 +115,9 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: Clients and services
 
-
+An API like this provides valuable data for multiple websites. A big example would be google that already does a similar interface when one searches for a movie. The API would simplify the data collection part on anyone's usecase. Also the beforementioned video creators could use this as a toolkit. Personally I would use this on my phone and search for a movie every time someone recommended me something or I saw a trailer on TV. 
 
 ## Related work
 <details>
@@ -149,7 +149,7 @@ uNoGS is a API that user can input a movie into and it tells the user where the 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Writing and researching |Eemeli Häyrynen|6h| 
+|Writing, researching and working on git|Eemeli Häyrynen|6h| 
 |||| 
 |||| 
 |||| 
