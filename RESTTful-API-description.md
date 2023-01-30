@@ -10,7 +10,6 @@
 </summary>
 
 <bloquote>
-We are creating a Web API that helps the user browse and find movies. The user inputs a name of a movie and then the API finds rotten tomatoes ratings to it and first few comments from there. It also finds if the movie is available for streaming in any of the most common streaming services. 
  
 This chapter must provide a good overview of the Web API that your group is going to develop during the course, and some insight into the (imaginary) microservice architecture it will be a part of. You should not focus in implementation aspects such as database structure,  interfaces or the request/responses formats. We recommend that you look into existing APIs (see Related work below) before writing the description for your own API.
 
