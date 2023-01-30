@@ -2,8 +2,8 @@
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
 |**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
+|Author 1 name|Eemeli Häyrynen|                 
+|Author 2 name|Severi Pitkänen|                
 |Author 3 name|         |                   
 |Author 4 name|         |                               
 |Evaluation mode |      |                   
