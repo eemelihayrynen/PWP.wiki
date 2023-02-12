@@ -63,6 +63,8 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: Description
 
+Online streaming service and movie renting service tries to sell its services to customers. Customer can choose a movie and pay for renting it or streaming it from the service. They can search for movies in the service and pick the one they want. Some customers however, do not know what they want to watch. There is a "We suggest you a movie based on your interests" function in the service where customer can input actors/directors/writers/movies and the function will return movies based on those inputs and give some basic information about those movies. This is where our API is used.
+
 We are creating a Web API that helps users browse and find movies. The API can find where a movie is streaming as well as gather quickly a rating and comments for the movie from a movie rating site. This is useful for a user that finds a movie and wants to quickly know whether the movie is worth it and if so where to watch it. The API slots into place into a procedure that is annoyingly long for a person searching for the right film to watch. This API for example could serve as a part of a website that presents movies, to have a small box in the corner of the screen saying "movie of the day" and then the name and picture of the film as well as rating and link to watch it. The API could also be used in videos, since there exists nowadays channels online that have a minute's description or scene for a movie. The video itself or the description could use the API for extra info and convenience for the user.
 
   
