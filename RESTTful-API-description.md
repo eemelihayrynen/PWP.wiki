@@ -124,8 +124,11 @@ Describe at least one client and one service that could use your Web API. You mu
 ---
 
 :pencil2: Clients and services
+Client could use the API to find movies featuring specific actor to watch, he can check if the movies is available in any of his preferred streaming services. Client could check all the movies made by some director and choose the highest rated one to watch. Client has different use cases too, client could be doing some kind of research on a director/writer/actor and this API is useful also in that situation.
+ 
+An API like this provides valuable data for multiple services. This API allows the service to implement search function to the customers, where the customers can search movies. They could also suggest customer movies with similar genres or actors using the API. Online services that deal with streaming movies and renting moviees can really benefit from this API. One example would be Google that already does a similar interface when one searches for a movie. The API would simplify the data collection part on anyone's usecase. A website could also use this API when writing an review, just include a screenshot of the ratings and comments the API provides for assurance. Games including movie knowledge could use this API to access movie information. Also the beforementioned video creators could use this as a toolkit.
 
-An API like this provides valuable data for multiple websites. A big example would be google that already does a similar interface when one searches for a movie. The API would simplify the data collection part on anyone's usecase. A website could also use this API when writing an review, just include a screenshot of the ratings and comments the API provides for assurance. Also the beforementioned video creators could use this as a toolkit. Personally I would use this on my phone and search for a movie every time someone recommended me something or I saw a trailer on TV. The uses are clearly existing.
+
 
 ## Related work
 <details>
