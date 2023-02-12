@@ -65,6 +65,10 @@ A really short version of an overview for the RESTful Web API could be:
 
 We are creating a Web API that helps users browse and find movies. The API can find where a movie is streaming as well as gather quickly a rating and comments for the movie from a movie rating site. This is useful for a user that finds a movie and wants to quickly know whether the movie is worth it and if so where to watch it. The API slots into place into a procedure that is annoyingly long for a person searching for the right film to watch. This API for example could serve as a part of a website that presents movies, to have a small box in the corner of the screen saying "movie of the day" and then the name and picture of the film as well as rating and link to watch it. The API could also be used in videos, since there exists nowadays channels online that have a minute's description or scene for a movie. The video itself or the description could use the API for extra info and convenience for the user.
 
+  
+
+
+
 ---
 
 
@@ -94,7 +98,10 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: Concepts and diagram
 
-API searches the databases for the ratings and the streaming services for the movie the user inputted. If request correct and the movie is found it will return links to the movie in both databases as well as needed data like the comments. A movie has its rating, streaming link, 3 comments, picture, and small extra info. This data is formatted to JSON or similar then only the necessary data is shown in the frontend. 
+
+User inputs a movie name and API returns a list of attributes of the movie. Entity in our case is a movie, it is possibility to make actors entities if we want to implement actor search into the API, but for now movie is the main entity. This entity has multiple attributes/relations. These relations include; movie_id, name, streaming service(s), rating, 3 comments, director, writer, cast, release_year, and genre(s). 
+
+It is possible to implement actors and directors as entites if we want to implement actor/director search. This way the user could search actor name to find movies including that actor. Same for the director. Actor/director entity would have the following relations/attributes; name, movies.  
 
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/55876843/215565360-2e3bcddf-01bc-4bdd-b2d7-9f47aa979ae7.png)
 
