@@ -103,10 +103,11 @@ User inputs a movie name and API returns a list of attributes of the movie. Enti
 
 It is possible to implement actors and directors as entites if we want to implement actor/director search. This way the user could search actor name to find movies including that actor. Same for the director. Actor/director entity would have the following relations/attributes; name, movies.  
 
-![Untitled Diagram drawio](https://user-images.githubusercontent.com/55876843/215565360-2e3bcddf-01bc-4bdd-b2d7-9f47aa979ae7.png)
-
+![relations](https://user-images.githubusercontent.com/55877672/218308855-a783bfa6-540f-40d2-a75f-2c1c5189bc40.png)
 
 ---
+
+
 
 ## API uses
 <details>
