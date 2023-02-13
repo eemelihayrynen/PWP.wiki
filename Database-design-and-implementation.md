@@ -79,7 +79,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: 
 
-The aim of our database is to provide only the most useful information about a movie with as simple structure as possible. To populate the database, we are going to use IMDB's data for basic movie info, which is available on [https://datasets.imdbws.com/](https://datasets.imdbws.com/). For this deadline we do not have a data for the streaming services for each movie, so we will randomly generate the data to be able to test the database and see later if we can scrape accurate data from somewhere or utilize external API to fetch it for each search.
+The aim of our database is to provide only the most useful information about a movie with as simple structure as possible. To populate the database eventually, we are going to use IMDB's data for basic movie info, which is available on [https://datasets.imdbws.com/](https://datasets.imdbws.com/). For this deadline we do not have a data for the streaming services for each movie, so we will randomly generate the data to be able to test the database and see later if we can scrape accurate data from somewhere or utilize external API to fetch it for each search. For this deadline, however, were unable to finish the IMDB database population, so have a script to add only one example movie to the database.
 
 Our database includes the following tables:
 
@@ -88,45 +88,49 @@ Our database includes the following tables:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|||||| 
-|title|||||| 
-|director||||||
-|streaming_services||||||
-|actors||||||
-|rating||||||
-|writer||||||
-|release_year||||||
-|genres||||||
+|id|integer||||primary key| 
+|title|string|256 char|||| 
+|comments|string|256 char||nullable||
+|rating|float|||nullable||
+|director_id|integer||||foreign key:director.id|
+|writer|string|256 char||nullable||
+|cast_id|integer||||foreign key:cast.id|
+|release_year|integer|||nullable||
+|genres|string|256 char||nullable||
 
 *Actor*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|||||| 
-|first_name|||||| 
-|last_name|||||| 
-|movie_id||||||
+|id|integer||||primary key| 
+|first_name|string|128 char|||| 
+|last_name|string|128 char|||| 
+|movie_id|integer||||foreign key: movie.id|
 
 *Director*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|||||| 
-|fist_name|||||| 
-|last_name|||||| 
-|movie_id||||||
+|id|integer||||primary key| 
+|fist_name|string|128 char|||| 
+|last_name|string|128 char|||| 
+|movie_id|integer|128 char|||foreign key: movie.id|
 
 *Streaming services*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|||||| 
-|name|||||| 
+|id|integer||||primary key| 
+|name|string|256 char|||| 
+|movie_id|integer|128 char|||foreign key: movie.id|
+:pencil2:
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+*Following diagram presents the relations in our database*
+
+
 
 ---
 
