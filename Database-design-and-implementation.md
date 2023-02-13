@@ -94,7 +94,6 @@ Our database includes the following tables:
 |rating|float|||nullable||
 |director_id|integer||||foreign key:director.id|
 |writer|string|256 char||nullable||
-|cast_id|integer||||foreign key:cast.id|
 |release_year|integer|||nullable||
 |genres|string|256 char||nullable||
 
