@@ -77,7 +77,40 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+:pencil2: 
+
+The aim of our database is to provide only the most useful information about a movie with as simple structure as possible. To populate the database, we are going to use IMDB's data for basic movie info, which is available on [https://datasets.imdbws.com/](https://datasets.imdbws.com/). For this deadline we do not have a data for the streaming services for each movie, so we will randomly generate the data to be able to test the database and see later if we can scrape accurate data from somewhere or utilize external API to fetch it for each search.
+
+Our database includes the following tables:
+
+*Movie*
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+||||||| 
+||||||| 
+||||||| 
+
+*Actor*
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+||||||| 
+||||||| 
+||||||| 
+
+*Director*
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+||||||| 
+||||||| 
+||||||| 
+
+*Streaming services*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
