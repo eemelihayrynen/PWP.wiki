@@ -130,11 +130,11 @@ Our database includes the following tables:
 *Following table presents the relations in our database*
 
 |                  | Movie | Actor | Director | StreamingService |
-|------------------|-------|-------|----------|------------------|
-| Movie            |       |       |          |                  |
-| Actor            |       |       |          |                  |
-| Director         |       |       |          |                  |
-| StreamingService |       |       |          |                  |
+|:----------------:|:-----:|:-----:|:--------:|:----------------:|
+| Movie            |   -   |   -   |    -     |        -         |
+| Actor            |  N:1  |   -   |    -     |        -         |
+| Director         |  N:1  |   -   |    -     |        -         |
+| StreamingService |  N:1  |   -   |    -     |        -         |
 
 ---
 
