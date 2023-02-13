@@ -88,7 +88,7 @@ Our database includes the following tables:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer||||primary key| 
+|id|integer|||unique|primary key| 
 |title|string|256 char|||| 
 |comments|string|256 char||nullable||
 |rating|float|||nullable||
@@ -103,7 +103,7 @@ Our database includes the following tables:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer||||primary key| 
+|id|integer|||unique|primary key| 
 |first_name|string|128 char|||| 
 |last_name|string|128 char|||| 
 |movie_id|integer||||foreign key: movie.id|
@@ -113,7 +113,7 @@ Our database includes the following tables:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer||||primary key| 
+|id|integer|||unique|primary key| 
 |fist_name|string|128 char|||| 
 |last_name|string|128 char|||| 
 |movie_id|integer|128 char|||foreign key: movie.id|
@@ -123,7 +123,7 @@ Our database includes the following tables:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer||||primary key| 
+|id|integer|||unique|primary key| 
 |name|string|256 char|||| 
 |movie_id|integer|128 char|||foreign key: movie.id|
 :pencil2:
@@ -169,15 +169,17 @@ Our database includes the following tables:
 
 ---
 
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
+:pencil2:
+
+*Implemented database design and script to input example entry can be found [here](https://github.com/eemelihayrynen/PWP/tree/main/database)*
 
 ---
 
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Design, implementation|Zdravko|6h| 
-|Design, documentation|Patrik|6h| 
+|Design, implementation, etc.|Zdravko|6h| 
+|Design, documentation, etc.|Patrik|6h| 
 |||| 
 |||| 
 |||| 
