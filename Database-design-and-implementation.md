@@ -128,9 +128,14 @@ Our database includes the following tables:
 |movie_id|integer|128 char|||foreign key: movie.id|
 :pencil2:
 
-*Following diagram presents the relations in our database*
+*Following table presents the relations in our database*
 
-
+|                  | Movie | Actor | Director | StreamingService |
+|------------------|-------|-------|----------|------------------|
+| Movie            |       |       |          |                  |
+| Actor            |       |       |          |                  |
+| Director         |       |       |          |                  |
+| StreamingService |       |       |          |                  |
 
 ---
 
@@ -171,8 +176,8 @@ Our database includes the following tables:
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Design, implementation|Zdravko|6h| 
+|Design, documentation|Patrik|6h| 
 |||| 
 |||| 
 |||| 
