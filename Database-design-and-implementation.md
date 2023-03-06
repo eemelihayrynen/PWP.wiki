@@ -179,6 +179,6 @@ Our database includes the following tables:
 |:------: |:----------:|:----------------:|
 |Design, implementation, etc.|Zdravko|6h| 
 |Design, documentation, etc.|Patrik|6h| 
-|Fixing issues, relationships, design|Severi|2h| 
+|Fixing issues, relationships, design|Severi Pitkänen|2h| 
 |||| 
 |||| 
