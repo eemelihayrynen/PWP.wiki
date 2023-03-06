@@ -56,10 +56,11 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |"/Moviesearch/<moviename>/"              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|MovieCollection|"/Moviesearch/<moviename>/"              |                      |                      |             |
+|MovieAddition       | "/Movie/"             |                      |                      |             |
+|ActorAddition|"/Actorsearch/<actorname>/"              |                      |                      |             |
+|ActorCollection|"/Actor/"              |                      |                      |             |
+|StreamingCollection|"/Streaming/<moviename>/"              |                      |                      |             |
 ---
 
 ## Basic implementation
