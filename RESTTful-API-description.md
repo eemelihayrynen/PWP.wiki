@@ -163,7 +163,7 @@ uNoGS is a API that user can input a movie into and it tells the user where the 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Writing, researching and working on git|Eemeli Häyrynen|6h| 
-|||| 
+|Fixing points, added points, added diagram, research|Severi Pitkänen|2h| 
 |||| 
 |||| 
 |||| 
