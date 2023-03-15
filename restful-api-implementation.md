@@ -241,7 +241,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Designing, coding, testing, research|Severi Pitkänen|6h| 
-|||| 
+|Designing, coding, testing, research|Patrik Pyykkönen|5h| 
 |||| 
 |||| 
 
