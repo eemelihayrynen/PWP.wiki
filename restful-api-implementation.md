@@ -56,11 +56,11 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|MovieCollection|"/Moviesearch/<moviename>/"              |                      |                      |             |
-|MovieAddition       | "/Movie/"             |                      |                      |             |
-|ActorAddition|"/Actorsearch/<actorname>/"              |                      |                      |             |
-|ActorCollection|"/Actor/"              |                      |                      |             |
-|StreamingCollection|"/Streaming/<moviename>/"              |                      |                      |             |
+|MovieItem|"/Moviesearch/<movie:movie>/"|Resource for getting (searching) existing movie or modifying it|GET,DELETE,PUT|GET,DELETE|
+|MovieCollection| "/movie/"             |Resource for adding a new movie to the database|POST|POST|
+|ActorItem|"/Actorsearch/<actorname>/"  |Resource for getting and modifying the actors|DELETE,GET,PUT|GET,DELETE|
+|ActorCollection|"/actor/"              |Resource for adding new actors|POST|POST|
+|StreamingCollection|"/streaming/<movie:movie>/"|Resource for everything for streaming services|PUT||
 ---
 
 ## Basic implementation
