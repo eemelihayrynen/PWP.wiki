@@ -153,7 +153,9 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+The api supports GET, POST, PUT and DELETE Rest API requests.
+
+
 
 ---
 
