@@ -134,8 +134,8 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-Functional testing has a coverage of 50% and was created after the main functionalities were working and therefore no errors have yet been found with them
-https://github.com/eemelihayrynen/PWP/blob/main/database/my_test.py
+Functional testing has a coverage of 62%, one major flaw we have is that the database still allows duplicates.
+
 ---
 
 ## REST conformance
