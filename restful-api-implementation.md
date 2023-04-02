@@ -134,7 +134,7 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+Functional testing has a coverage of 50% and was created after the main functionalities were working and therefore no errors have yet been found with them
 
 ---
 
