@@ -134,7 +134,7 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-Functional testing has a coverage of 62%, one major flaw we have is that the database still allows duplicates.
+Functional testing has a coverage of 68%, one major flaw we have is that the database still allows duplicates.
 https://github.com/eemelihayrynen/PWP/blob/main/database/my_test.py
 ---
 
