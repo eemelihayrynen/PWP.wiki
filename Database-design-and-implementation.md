@@ -92,9 +92,10 @@ Our database includes the following tables:
 |title|string|256 char|||| 
 |comments|string|256 char||nullable||
 |rating|float|||nullable||
-|director_id|integer||||foreign key:director.id|
+|actor|array|||nullable|foreign key:actor.id|
+|directors|array|||nullable|foreign key:director.id|
 |writer|string|256 char||nullable||
-|release_year|integer|||nullable||
+|release_year|integer|||||
 |genres|string|256 char||nullable||
 
 *Actor*
