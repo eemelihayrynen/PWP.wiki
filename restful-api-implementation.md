@@ -185,6 +185,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 ---
 
 :pencil2: *Write your text here*
+
 We have url converters for Movie, Actor and Streaming items. This allows us to pass custom data types to our view functions. Trade-offs are possibly higher complexity and higher chance for errors caused by that complexity.
 
 app.url_map.converters["movie"] = MovieConverter
@@ -198,6 +199,7 @@ api.add_resource(StreamingCollection,"/streaming/", endpoint = "streaming")
 api.add_resource(StreamingItem,"/streaming/<streamingservice:streamingservice>/", endpoint = "streamings")
 
 As you can see we use converters for StreamingItem, ActorItem and MovieItem. These make sense, because they need custom parameters for the methods
+
 ---
 
 ### Schema Validation
