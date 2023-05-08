@@ -83,56 +83,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 The aim of our database is to provide only the most useful information about a movie with as simple structure as possible. To populate the database eventually, we are going to use IMDB's data for basic movie info, which is available on [https://datasets.imdbws.com/](https://datasets.imdbws.com/). For this deadline we do not have a data for the streaming services for each movie, so we will randomly generate the data to be able to test the database and see later if we can scrape accurate data from somewhere or utilize external API to fetch it for each search. For this deadline, however, were unable to finish the IMDB database population, so have a script to add only one example movie to the database.
 
-Our database includes the following tables:
-
-*Movie*
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|||unique|primary key| 
-|title|string|256 char|||| 
-|comments|string|256 char||nullable||
-|rating|float|||nullable||
-|actor|array|||nullable|foreign key:actor.id|
-|directors|array|||nullable|foreign key:director.id|
-|writer|string|256 char||nullable||
-|release_year|integer|||||
-|genres|string|256 char||nullable||
-
-*Actor*
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|||unique|primary key| 
-|first_name|string|128 char|||| 
-|last_name|string|128 char|||| 
-|movie_id|integer||||foreign key: movie.id|
-
-*Director*
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|||unique|primary key| 
-|fist_name|string|128 char|||| 
-|last_name|string|128 char|||| 
-|movie_id|integer|128 char|||foreign key: movie.id|
-
-*Streaming services*
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|||unique|primary key| 
-|name|string|256 char|||| 
-|movie_id|integer|128 char|||foreign key: movie.id|
-:pencil2:
-
-*Following table presents the relations in our database*
 
 ![database](https://user-images.githubusercontent.com/55877672/236870900-b200dbc5-c7b2-4c55-915d-865b4616d38f.png)
+*Following table presents the relations in our database*
+
 
 |                  | Movie | Actor | Director | StreamingService |
 |:----------------:|:-----:|:-----:|:--------:|:----------------:|
