@@ -244,7 +244,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 |Designing, coding, testing, research|Severi Pitkänen|8h| 
 |Designing, coding, testing, research|Patrik Pyykkönen|5h| 
-|||| 
+|Designing, coding, testing, research|Eemeli Häyrynen|6h| 
 |||| 
 
 
