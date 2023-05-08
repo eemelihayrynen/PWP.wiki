@@ -98,6 +98,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
+Combining work done separetly was a challenge. Creating the idea and limiting the scope of the project was fun and easy.
 ---
 
 ## Comments about the course
