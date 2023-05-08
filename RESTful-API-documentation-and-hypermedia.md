@@ -122,7 +122,11 @@ We wanted to implement hypermedia to support client implementation. We chose Mas
 
 Only URI user needs to know is /api/ which gives the user the root. User can navigate the API using links through hypermedia.
 
-Each Item resource (movie, actor and streamingservice) has an custom link to delete method. User can use GET method to see all the movies/actors/streamingservices and can then delete something if user sees something that is not needed
+Each Item resource (movie, actor and streamingservice) has an custom link to delete method. User can use GET method to see all the movies/actors/streamingservices and can then delete something if user sees something that is not needed.
+
+Our API also has self link which points to the current resource. User can find this useful while navigating the API using links.
+
+Template link shows the user that what templates for example actor and movie database uses. 
 
 
 ---
