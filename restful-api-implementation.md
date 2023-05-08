@@ -216,7 +216,7 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 :pencil2: *Write your text here*
-
+We have static method on each db.Model class that we use for schema validation. We use Draft7Validator as our format checker in resources. We have descriptions for each field so user knows what to put in each field. 
 ---
 
 ### Caching
