@@ -138,6 +138,6 @@ The aim of our database is to provide only the most useful information about a m
 |:------: |:----------:|:----------------:|
 |Design, implementation, etc.|Zdravko|6h| 
 |Design, documentation, etc.|Patrik|6h| 
-|Fixing issues, relationships, design|Severi Pitkänen|7h| 
+|Fixing issues, relationships, design, documentation|Severi Pitkänen|7h| 
 |||| 
 |||| 
