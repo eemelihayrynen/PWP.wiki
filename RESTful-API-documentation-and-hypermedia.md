@@ -118,7 +118,13 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 :pencil2: <em>Write your text here </em>
 
-We wanted to implement hypermedia to support client implementation. We chose Mason as our hypermedia format, because of its clear syntax for defining hypermedia elements and connecting them to body. It was also used in course excercises so it was already familiar to us.
+We wanted to implement hypermedia to support client implementation. We chose Mason as our hypermedia format, because of its clear syntax for defining hypermedia elements and connecting them to body. It also is JSON-based which makes it easier to use to average programmers. It was also used in course excercises so it was already familiar to us. Using hypermedia we achieved connectedness which is not possible in the IANA standard. The clients can discover controls through links which they can use to interact with related resources. IANA standard does not define a link relation for deleting something.
+
+Only URI user needs to know is /api/ which gives the user the root. User can navigate the API using links through hypermedia.
+
+Each Item resource (movie, actor and streamingservice) has an custom link to delete method. User can use GET method to see all the movies/actors/streamingservices and can then delete something if user sees something that is not needed
+
+
 ---
 
 ## Resources allocation
