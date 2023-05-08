@@ -134,7 +134,7 @@ Template link shows the user that what templates for example actor and movie dat
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Hypermedia coding, research documentation|Severi Pitkänen|8h| 
+|Hypermedia coding, research, documentation|Severi Pitkänen|8h| 
 |||| 
 |||| 
 |||| 
