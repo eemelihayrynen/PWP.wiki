@@ -118,7 +118,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 :pencil2: <em>Write your text here </em>
 
-
+We wanted to implement hypermedia to support client implementation. We chose Mason as our hypermedia format, because of its clear syntax for defining hypermedia elements and connecting them to body. It was also used in course excercises so it was already familiar to us.
 ---
 
 ## Resources allocation
