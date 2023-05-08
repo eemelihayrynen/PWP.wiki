@@ -56,7 +56,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 :pencil2: *Write here your text*
-
+Our RESTful API is mostly in one file. Dividing it into multiple files would make the code and development simpler. Right now navigating the code while developing slows the process and makes the code complex.
 ---
 
 ## Lessons learnt
@@ -73,7 +73,7 @@ Discuss in this section the things that you would have done differently if you s
 </details>
 
 ---
-
+I would make sure that work already done is good enough to move into the next phase of development. We had to go back multiple times to fix our previous code so we could implement new functionality. I would also allocate time for the project different way. We made multiple 2-3 sprints of coding then would do nothing for weeks.
 
 :pencil2: *Write here your text*
 ---
