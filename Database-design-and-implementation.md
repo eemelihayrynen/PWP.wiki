@@ -13,6 +13,8 @@
 In this section students must design and implement the database structure (mainly the data model).
 
 In this section you must implement:
+
+
 <ul>
 <li>The database table structure.</li>
 <li>The data models (ORM)</li>
@@ -129,6 +131,8 @@ Our database includes the following tables:
 :pencil2:
 
 *Following table presents the relations in our database*
+
+![database](https://user-images.githubusercontent.com/55877672/236870900-b200dbc5-c7b2-4c55-915d-865b4616d38f.png)
 
 |                  | Movie | Actor | Director | StreamingService |
 |:----------------:|:-----:|:-----:|:--------:|:----------------:|
