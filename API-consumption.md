@@ -190,6 +190,8 @@ You must provide a description of the service. You must clarify which are the go
 
 There is a streaming service check implemented which looks for outdated streaming service data per movie when a get method is used on a single movie. This method uses a Justwatch API that looks up the streaming services where the movie is currently and outputs the up-to-date data to the end user. Justwatch is a website that specialises in informations about movies and such.
 
+We have also another auxiliary service used by the API that is fetching a movie poster for matching title from The Movie Database API. Our API will provide a link to the client for the movie poster via hypermedia control, and client utilizes this link by getting an image for the movie details page.
+
 ---
 
 ### Functional requirements
