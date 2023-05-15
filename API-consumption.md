@@ -60,7 +60,16 @@ You must provide a description of the application. You must clarify which are th
 
 ---
 :pencil2: *Write here your application description*
+The key idea of our API was to provide user some basic information about an interesting movie and in what streaming services it can be found from. The simple client application tries to fulfill this need via providing three functionalities to get data from our movie API:
 
+1. Client enables searching movies by title.
+If the title is found from the database, details of the movie are shown on the client.
+2. Client allows browsing all movies in the database.
+All movies are presented in a list with links to go to more details.
+3. Client enables browsing movies by a streaming service
+User can select a streaming service that is included in the database and see all movies currently streaming in it.
+
+The client composes of three static html files, one for each use case, and the data is fetched via JavaScript from the REST API.
 ---
 
 ### Functional requirements
