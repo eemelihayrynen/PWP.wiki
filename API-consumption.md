@@ -70,6 +70,7 @@ All movies are presented in a list with links to go to more details.
 User can select a streaming service that is included in the database and see all movies currently streaming in it.
 
 The client composes of three static html files, one for each use case, and the data is fetched via JavaScript from the REST API.
+
 ---
 
 ### Functional requirements
