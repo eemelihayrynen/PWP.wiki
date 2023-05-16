@@ -136,5 +136,5 @@ Template link shows the user that what templates for example actor and movie dat
 |:------: |:----------:|:----------------:|
 |Hypermedia coding, research, documentation|Severi Pitkänen|8h| 
 |Coding, fixing, research, documentation|Patrik Pyykkönen|12h| 
-|||| 
+|coding, testing, research|Eemeli Häyrynen|10h| 
 |||| 
