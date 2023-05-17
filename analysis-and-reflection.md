@@ -54,10 +54,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 ---
 
 
-
-:pencil2: *Write here your text*
-
-Our RESTful API is mostly in one file. Dividing it into multiple files would make the code and development simpler. Right now navigating the code while developing slows the process and makes the code complex.
+Our RESTful API is mostly in one file. Dividing it into multiple files would make the code and development simpler. Right now navigating the code while developing slows the process and makes the code complex. I would add some 
 ---
 
 ## Lessons learnt
@@ -76,7 +73,8 @@ Discuss in this section the things that you would have done differently if you s
 ---
 I would make sure that work already done is good enough to move into the next phase of development. We had to go back multiple times to fix our previous code so we could implement new functionality. I would also allocate time for the project different way. We made multiple 2-3 sprints of coding then would do nothing for weeks.
 
-:pencil2: *Write here your text*
+We implemented some sections for nothing because later code made it obsolete (deserializer, serializer replaced some older code and were much more efficient too). With current knowledge I would know to implement some functions earlier.
+
 ---
 
 
@@ -96,9 +94,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
-
-Combining work done separetly was a challenge. Creating the idea and limiting the scope of the project was fun and easy.
+Combining work done separetly was a challenge. Keeping up with the functionality other members made was also a challenge. One of our group members left which made the workload much higher for the other members. Creating the idea and limiting the scope of the project was fun and easy.
 ---
 
 ## Comments about the course
@@ -117,13 +113,13 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+I enjoyed the course, workload felt personally too high.
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Writing|Severi Pitkänen|1h| 
 |||| 
 |||| 
 |||| 
