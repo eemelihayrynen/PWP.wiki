@@ -260,7 +260,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Coding, testing, auxiliary, populate|Eemeli Häyrynen|15h| 
-|||| 
+|Client, auxiliary|Patrik Pyykkönen|16h|
 |||| 
 |||| 
 |||| 
