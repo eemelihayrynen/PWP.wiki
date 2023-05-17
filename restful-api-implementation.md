@@ -277,7 +277,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Designing, coding, testing, research|Severi Pitkänen|8h| 
+|Designing, coding, testing, research|Severi Pitkänen|10h| 
 |Designing, coding, testing, research|Patrik Pyykkönen|12h| 
 |Designing, coding, testing, research|Eemeli Häyrynen|6h| 
 |||| 
