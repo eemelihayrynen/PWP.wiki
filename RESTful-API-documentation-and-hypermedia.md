@@ -65,7 +65,8 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-![image](https://user-images.githubusercontent.com/55876843/229377908-ba81b234-167f-42d3-b969-3faabb29bef6.png)
+
+![haha](https://github.com/eemelihayrynen/PWP/assets/55876843/2aa27c23-3685-4df7-be24-e705fb6c836e)
 
 ---
 
