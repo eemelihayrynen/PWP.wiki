@@ -153,10 +153,25 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 </details>
 
 ---
+Adressablity:
 
-The api supports GET, POST, PUT and DELETE Rest API requests.
+Each resource in our API that we want user to have access to is exposed via its own URI
+The URI will always provide the same information unless the item has been modified or deleted in the database.
 
+Uniform interface:
 
+Our API uses the standard HTTP methods with their original meaning:
+Our API has at least one GET, POST, PUT and DELETE method implemented.
+
+Our API uses standard JSON format for POST and PUT requests and MASON for hypermedia GET requests.
+
+Statelessness:
+
+Our API is stateless and does not store application states. Each request is handled independently for every request and the request will provide the same answer for every client.
+
+Connectedness:
+
+We are using hypermedia controls to provide links between and to other resources.
 
 ---
 
@@ -217,7 +232,12 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 :pencil2: *Write your text here*
-We have static method on each db.Model class that we use for schema validation. We use Draft7Validator as our format checker in resources. We have descriptions for each field so user knows what to put in each field. 
+
+We have static method on each db.Model class that we use for schema validation. We use Draft7Validator as our format checker in resources. We have descriptions for each field so user knows what to put in each field.
+
+For example in movie schema we are utilizing other schemas form actor, director and streaming service to avoid duplicating the schemas.
+
+We have also some short versions of schemas for GET methods but not used in validation.
 ---
 
 ### Caching
