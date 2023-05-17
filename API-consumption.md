@@ -214,9 +214,13 @@ Provide a diagram that shows how the service communicates with other parts in th
 </details>
 
 ---
+
 ![image](https://user-images.githubusercontent.com/55876843/236936850-64b004e6-ceb8-42a9-a0eb-dd2d6658ed75.png)
+![posterapidiagram drawio](https://github.com/eemelihayrynen/PWP/assets/14833529/b3295401-167f-49a7-816e-bc69c78c7aee)
 
 ---
+
+
 ## Auxiliary service implementation
 
 <details>
