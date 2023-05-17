@@ -92,6 +92,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 :pencil2: *Draw your diagram here including a discussion of use cases*
 
+![usecasediagram drawio (1)](https://github.com/eemelihayrynen/PWP/assets/14833529/8771fbb1-12f1-46fc-aaa0-150f45844bf4)
 ---
 
 
