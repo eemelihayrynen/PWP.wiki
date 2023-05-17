@@ -110,8 +110,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </details>
 
 ---
-
-:pencil2: *Add your diagrams here*
+![hoh](https://github.com/eemelihayrynen/PWP/assets/55876843/ef3ebd38-86ea-4238-b002-326f13cd8a3c)
+rough plan
 
 ---
 
