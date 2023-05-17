@@ -132,9 +132,10 @@ Draw the screen workflow of your client (which are the possible screens that you
 </details>
 
 ---
-![heh](https://github.com/eemelihayrynen/PWP/assets/55876843/7e8e3566-d1e4-4e8b-90b4-b3398f30cf85)
 
-You can access any of the screens from any of the screens with the convinient top bar menu.
+![heh](https://github.com/eemelihayrynen/PWP/assets/55876843/98573843-e7cf-4730-b5bb-f1df5fa645cb)
+
+You can access any of the screens from any of the screens with the convenient top bar menu.
 
 ## Client implementation
 
