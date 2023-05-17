@@ -120,7 +120,7 @@ I enjoyed the course, workload felt personally too high.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Writing|Severi Pitkänen|1h| 
-|||| 
+|Writing|Eemeli Häyrynen|0.1h| 
 |||| 
 |||| 
 |||| 
