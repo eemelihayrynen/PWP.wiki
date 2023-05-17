@@ -123,7 +123,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </summary>
 
 <bloquote>
-![heh](https://github.com/eemelihayrynen/PWP/assets/55876843/46940907-d2e2-4ee6-a113-15e240f56540)
+
 
 Draw the screen workflow of your client (which are the possible screens that you can access from one specific screen?)
 
@@ -132,7 +132,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 </details>
 
 ---
-![heh](https://github.com/eemelihayrynen/PWP/assets/55876843/46940907-d2e2-4ee6-a113-15e240f56540)
+![heh](https://github.com/eemelihayrynen/PWP/assets/55876843/7e8e3566-d1e4-4e8b-90b4-b3398f30cf85)
+
 You can access any of the screens from any of the screens with the convinient top bar menu.
 
 ## Client implementation
