@@ -56,11 +56,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|MovieItem|"/movie/<movie:movie>/"|Resource for getting (searching) existing movie or modifying it|GET,DELETE,PUT|GET,DELETE|
-|MovieCollection| "/movie/"             |Resource for adding a new movie to the database|POST|POST|
-|ActorItem|"/actor/<actorname:actorname>/"  |Resource for getting and modifying the actors|DELETE,GET,PUT|GET,DELETE|
+|MovieItem|"/movie/<movie:movie>/"|Resource for getting (searching) existing movie or modifying it|GET,DELETE,PUT|GET,DELETE,PUT|
+|MovieCollection| "/movie/"             |Resource for adding a new movie to the database|GET,POST|GET,POST|
+|ActorItem|"/actor/<actorname:actorname>/"  |Resource for getting and modifying the actors|DELETE,GET,PUT|GET,DELETE,PUT|
 |ActorCollection|"/actor/"              |Resource for adding new actors|POST|POST|
-|StreamingCollection|"/streaming/<movie:movie>/"|Resource for everything for streaming services|PUT||
+|StreamingCollection|"/streaming/"|Resource for Getting all streaming services and posting new|GET,POST|GET,POST|
+|StreamingCollection|"/streaming/<streamingservice:streamingservice>/"|Resource for single service and modifying one|GET,PUT|GET,PUT|
 ---
 
 ## Basic implementation
@@ -257,7 +258,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Designing, coding, testing, research|Severi Pitkänen|8h| 
-|Designing, coding, testing, research|Patrik Pyykkönen|5h| 
+|Designing, coding, testing, research|Patrik Pyykkönen|12h| 
 |Designing, coding, testing, research|Eemeli Häyrynen|6h| 
 |||| 
 
