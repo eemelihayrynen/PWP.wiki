@@ -97,7 +97,7 @@ For all resources you must cover:
 
 ---
 
-(https://github.com/eemelihayrynen/PWP/blob/main/database/doc/moviesearch.yml)
+(https://github.com/eemelihayrynen/PWP/tree/main/app/doc)
 
 
 ---
