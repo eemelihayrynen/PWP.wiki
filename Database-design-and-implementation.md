@@ -91,9 +91,9 @@ The aim of our database is to provide only the most useful information about a m
 |                  | Movie | Actor | Director | StreamingService |
 |:----------------:|:-----:|:-----:|:--------:|:----------------:|
 | Movie            |   -   |   -   |    -     |        -         |
-| Actor            |  N:1  |   -   |    -     |        -         |
-| Director         |  N:1  |   -   |    -     |        -         |
-| StreamingService |  N:1  |   -   |    -     |        -         |
+| Actor            |  N:N  |   -   |    -     |        -         |
+| Director         |  N:N  |   -   |    -     |        -         |
+| StreamingService |  N:N  |   -   |    -     |        -         |
 
 ---
 
@@ -137,7 +137,7 @@ The aim of our database is to provide only the most useful information about a m
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Design, implementation, etc.|Zdravko|6h| 
-|Design, documentation, etc.|Patrik|6h| 
+|Design, documentation, etc.|Patrik|10h| 
 |Fixing issues, relationships, design, documentation|Severi Pitkänen|7h| 
 |||| 
 |||| 
