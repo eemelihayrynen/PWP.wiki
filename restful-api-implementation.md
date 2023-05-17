@@ -279,7 +279,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 |Designing, coding, testing, research|Severi Pitkänen|10h| 
 |Designing, coding, testing, research|Patrik Pyykkönen|12h| 
-|Designing, coding, testing, research|Eemeli Häyrynen|6h| 
+|Designing, coding, testing, research|Eemeli Häyrynen|9h| 
 |||| 
 
 
