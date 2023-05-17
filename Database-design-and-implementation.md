@@ -85,7 +85,7 @@ The aim of our database is to provide only the most useful information about a m
 
 
 ![database](https://user-images.githubusercontent.com/55877672/236870900-b200dbc5-c7b2-4c55-915d-865b4616d38f.png)
-*Following table presents the relations in our database*
+*Following table presents the relations in our database. Association tables needed for the many-to-many relationships are left out for brevity.*
 
 
 |                  | Movie | Actor | Director | StreamingService |
