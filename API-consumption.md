@@ -68,6 +68,8 @@ If the title is found from the database, details of the movie are shown on the c
 All movies are presented in a list with links to go to more details.
 3. Client enables browsing movies by a streaming service
 User can select a streaming service that is included in the database and see all movies currently streaming in it.
+4. Enables editing and deleting a movie via movie search page.
+5. Enables posting a new movie.
 
 The client composes of three static html files, one for each use case, and the data is fetched via JavaScript from the REST API.
 
@@ -261,7 +263,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Coding, testing, auxiliary, populate|Eemeli Häyrynen|15h| 
-|Client, auxiliary|Patrik Pyykkönen|16h|
+|Client, auxiliary|Patrik Pyykkönen|22h|
 |||| 
 |||| 
 |||| 
